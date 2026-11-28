@@ -1,6 +1,99 @@
 {
- "updated": "2026-11-28T15:25:15+00:00",
+ "updated": "2026-11-28T21:13:15+00:00",
  "events": [
+  {
+   "key": "cfb:401858311:scorigami-second",
+   "league": "cfb",
+   "category": "never-before",
+   "tier": "rare",
+   "title": "Only the second 45–11 final ever",
+   "detail": "BC 11, MIA 45 matches a final score that had happened just once before.",
+   "date": "2026-11-28T17:00Z",
+   "game_id": "401858311",
+   "matchup": "BC 11, MIA 45",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401858311",
+   "teams": [
+    "BC",
+    "MIA"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png"
+   ],
+   "players": [],
+   "facts": [
+    "The only other 45–11 game in College Football history: ASU 45, SJSU 11 on 1969-10-18."
+   ],
+   "blurb": "Miami's 45–11 win over Boston College matched a final that had happened just once before: Arizona State 45, San Jose State 11 on 1969-10-18. Same score, more than half a century apart.",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 3.0,
+   "found": "2026-11-28T21:13:09+00:00"
+  },
+  {
+   "key": "cfb:401858314:long-play:401858314378",
+   "league": "cfb",
+   "category": "oddity",
+   "tier": "rare",
+   "title": "100-yard kickoff return touchdown",
+   "detail": "Jonaz Walton went the distance: Jonaz Walton 100 Yd Kickoff Return (Spencer Porath Kick)",
+   "date": "2026-11-28T17:00Z",
+   "game_id": "401858314",
+   "matchup": "ND 52, SYR 17",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401858314",
+   "teams": [
+    "ND",
+    "SYR"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png"
+   ],
+   "players": [
+    "Jonaz Walton"
+   ],
+   "facts": [],
+   "blurb": "Jonaz Walton took a kickoff at his own goal line and never stopped, a full 100 yards for the score. Spencer Porath added the kick. A return like this means beating every single coverage man to the edge.",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.6,
+   "found": "2026-11-28T21:13:09+00:00"
+  },
+  {
+   "key": "cfb:401858313:long-play:401858313401",
+   "league": "cfb",
+   "category": "oddity",
+   "tier": "rare",
+   "title": "100-yard kickoff return touchdown",
+   "detail": "Jaden Jefferson went the distance: Jaden Jefferson 100 Yd Kickoff Return (Aeron Burrell Kick)",
+   "date": "2026-11-28T17:00Z",
+   "game_id": "401858313",
+   "matchup": "NCSU 6, UNC 35",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401858313",
+   "teams": [
+    "UNC",
+    "NCSU"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png"
+   ],
+   "players": [
+    "Jaden Jefferson"
+   ],
+   "facts": [],
+   "blurb": "Jaden Jefferson fielded the kickoff and raced a full 100 yards to the end zone, with Aeron Burrell adding the kick. A return like this takes a clean seam, great blocking and a burst nobody can catch.",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.6,
+   "found": "2026-11-28T21:13:10+00:00"
+  },
   {
    "key": "news:ce0d9fecae548862",
    "league": "other",
