@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:37:25+00:00",
+ "updated": "2026-11-29T02:05:55+00:00",
  "events": [
   {
    "key": "news:2bef88ac0659e1a3",
@@ -46,6 +46,37 @@
    "live": false,
    "score": 3.0,
    "found": "2026-11-28T23:37:25+00:00"
+  },
+  {
+   "key": "cfb:401870804:sacks:5194617",
+   "league": "cfb",
+   "category": "milestone",
+   "tier": "epic",
+   "title": "Jaiden Grimes: 5.5 sacks",
+   "detail": "Jaiden Grimes (Kennesaw State Owls) put up 5.5 sacks in KENN 35, WKU 31.",
+   "date": "2026-11-28T18:00Z",
+   "game_id": "401870804",
+   "matchup": "KENN 35, WKU 31",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401870804",
+   "teams": [
+    "KENN",
+    "WKU"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png"
+   ],
+   "players": [
+    "Jaiden Grimes"
+   ],
+   "facts": [],
+   "blurb": "Jaiden Grimes lived in the WKU backfield, piling up 5.5 sacks as Kennesaw State edged the Hilltoppers 35-31. A sack binge like that is a rarity, since one defender usually can't beat the blocking and the clock that many times in a single game.",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 3.0,
+   "found": "2026-11-29T02:05:49+00:00"
   },
   {
    "key": "cfb:401858311:scorigami-second",
