@@ -1,6 +1,66 @@
 {
- "updated": "2026-11-29T02:05:55+00:00",
+ "updated": "2026-11-29T10:18:36+00:00",
  "events": [
+  {
+   "key": "nba:401910049:upset",
+   "league": "nba",
+   "category": "wild",
+   "tier": "rare",
+   "title": "13.5-point underdog Bucks win outright",
+   "detail": "Milwaukee Bucks were 13.5-point underdogs and won OKC 111, MIL 119.",
+   "date": "2026-11-29T01:00Z",
+   "game_id": "401910049",
+   "matchup": "OKC 111, MIL 119",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910049",
+   "teams": [
+    "MIL",
+    "OKC"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+   ],
+   "players": [],
+   "facts": [],
+   "blurb": "Thirteen and a half points is a mountain of respect to ask a team to climb, and Milwaukee climbed it anyway. The Bucks went into OKC and won 119-111, flipping the oddsmakers' script outright.",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.0,
+   "found": "2026-11-29T10:18:30+00:00"
+  },
+  {
+   "key": "cfb:401858541:throw-and-catch-td:4922988",
+   "league": "cfb",
+   "category": "oddity",
+   "tier": "rare",
+   "title": "Jamari Johnson threw a TD and caught one",
+   "detail": "Jamari Johnson (Oregon Ducks) both threw and caught a touchdown pass.",
+   "date": "2026-11-29T00:30Z",
+   "game_id": "401858541",
+   "matchup": "WASH 33, ORE 27",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401858541",
+   "teams": [
+    "ORE",
+    "WASH"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png"
+   ],
+   "players": [
+    "Jamari Johnson"
+   ],
+   "facts": [],
+   "blurb": "Jamari Johnson played both ends of the touchdown pass for Oregon, throwing one and catching one. That's a rare double for a single player, even in a 33-27 loss to Washington.",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.6,
+   "found": "2026-11-29T10:18:31+00:00"
+  },
   {
    "key": "news:2bef88ac0659e1a3",
    "league": "other",
