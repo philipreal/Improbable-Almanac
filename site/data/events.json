@@ -1,6 +1,29 @@
 {
- "updated": "2026-11-29T10:18:36+00:00",
+ "updated": "2026-11-29T17:42:21+00:00",
  "events": [
+  {
+   "key": "news:1a6d60bc7ca7524d",
+   "league": "other",
+   "category": "milestone",
+   "tier": "epic",
+   "title": "Bournemouth extend club-record winning streak to eleven",
+   "detail": "Bournemouth beat Fulham 2-1 at Craven Cottage, extending their club-record run to 11 consecutive wins.",
+   "date": "2026-11-29T16:17:21+00:00",
+   "game_id": "",
+   "matchup": "",
+   "link": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
+   "teams": [],
+   "team_logos": [],
+   "players": [],
+   "facts": [],
+   "blurb": "Bournemouth beat Fulham 2-1 at Craven Cottage, extending their club-record run to 11 consecutive wins.",
+   "source": "news",
+   "source_name": "The Guardian",
+   "sport": "soccer",
+   "live": false,
+   "score": 3.0,
+   "found": "2026-11-29T17:42:21+00:00"
+  },
   {
    "key": "nba:401910049:upset",
    "league": "nba",
