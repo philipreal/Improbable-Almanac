@@ -1,6 +1,29 @@
 {
- "updated": "2026-11-30T00:00:01+00:00",
+ "updated": "2026-11-30T22:23:38+00:00",
  "events": [
+  {
+   "key": "news:c115e02c21d0d8db",
+   "league": "other",
+   "category": "milestone",
+   "tier": "legendary",
+   "title": "Sawe runs first sub-two-hour marathon at London",
+   "detail": "Sabastian Sawe set a sub-two-hour marathon world record at the London Marathon in April, later named World Athletics' Moment of the Year. The text presents this as a historic first.",
+   "date": "2026-11-30T08:44:51+00:00",
+   "game_id": "",
+   "matchup": "",
+   "link": "https://www.bbc.co.uk/sport/athletics/articles/cje39x7y57n2o?at_medium=RSS&at_campaign=rss",
+   "teams": [],
+   "team_logos": [],
+   "players": [],
+   "facts": [],
+   "blurb": "Sabastian Sawe set a sub-two-hour marathon world record at the London Marathon in April, later named World Athletics' Moment of the Year. The text presents this as a historic first.",
+   "source": "news",
+   "source_name": "BBC Sport",
+   "sport": "athletics",
+   "live": false,
+   "score": 4.0,
+   "found": "2026-11-30T22:23:38+00:00"
+  },
   {
    "key": "news:565efc6101d0f6cd",
    "league": "nfl",
