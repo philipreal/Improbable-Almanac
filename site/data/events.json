@@ -1,6 +1,66 @@
 {
- "updated": "2026-11-30T22:23:38+00:00",
+ "updated": "2026-12-03T12:16:08+00:00",
  "events": [
+  {
+   "key": "nba:401910084:comeback",
+   "league": "nba",
+   "category": "wild",
+   "tier": "rare",
+   "title": "Timberwolves storm back from 24 points down",
+   "detail": "Minnesota Timberwolves trailed by 24 and won MIN 124, LAC 122.",
+   "date": "2026-12-03T03:30Z",
+   "game_id": "401910084",
+   "matchup": "MIN 124, LAC 122",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910084",
+   "teams": [
+    "MIN",
+    "LAC"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+   ],
+   "players": [],
+   "facts": [
+    "The biggest comeback in NBA history is 36 points (Jazz over the Nuggets, 1996)."
+   ],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.0,
+   "found": "2026-12-03T12:16:06+00:00"
+  },
+  {
+   "key": "nba:401910082:upset",
+   "league": "nba",
+   "category": "wild",
+   "tier": "rare",
+   "title": "12.5-point underdog Nets win outright",
+   "detail": "Brooklyn Nets were 12.5-point underdogs and won BKN 119, OKC 111.",
+   "date": "2026-12-03T01:00Z",
+   "game_id": "401910082",
+   "matchup": "BKN 119, OKC 111",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910082",
+   "teams": [
+    "BKN",
+    "OKC"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+   ],
+   "players": [],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.0,
+   "found": "2026-12-03T12:16:06+00:00"
+  },
   {
    "key": "news:c115e02c21d0d8db",
    "league": "other",
