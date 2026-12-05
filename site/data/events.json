@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-03T12:16:08+00:00",
+ "updated": "2026-12-05T04:44:06+00:00",
  "events": [
+  {
+   "key": "cfb:401869546:throw-and-catch-td:5150998",
+   "league": "cfb",
+   "category": "oddity",
+   "tier": "rare",
+   "title": "Blake Baker threw a TD and caught one",
+   "detail": "Blake Baker (Louisiana Tech Bulldogs) both threw and caught a touchdown pass.",
+   "date": "2026-12-05T00:00Z",
+   "game_id": "401869546",
+   "matchup": "LT 17, GASO 41",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401869546",
+   "teams": [
+    "LT",
+    "GASO"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png"
+   ],
+   "players": [
+    "Blake Baker"
+   ],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.6,
+   "found": "2026-12-05T04:44:04+00:00"
+  },
   {
    "key": "nba:401910084:comeback",
    "league": "nba",
