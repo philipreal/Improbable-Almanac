@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-05T04:44:06+00:00",
+ "updated": "2026-12-06T11:15:47+00:00",
  "events": [
+  {
+   "key": "cfb:401869532:throw-and-catch-td:4775136",
+   "league": "cfb",
+   "category": "oddity",
+   "tier": "rare",
+   "title": "Owen McCown threw a TD and caught one",
+   "detail": "Owen McCown (UTSA Roadrunners) both threw and caught a touchdown pass.",
+   "date": "2026-12-06T01:00Z",
+   "game_id": "401869532",
+   "matchup": "UNT 38, UTSA 39",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401869532",
+   "teams": [
+    "UTSA",
+    "UNT"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png"
+   ],
+   "players": [
+    "Owen McCown"
+   ],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.6,
+   "found": "2026-12-06T11:15:46+00:00"
+  },
   {
    "key": "cfb:401869546:throw-and-catch-td:5150998",
    "league": "cfb",
