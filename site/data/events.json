@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-06T11:15:47+00:00",
+ "updated": "2026-12-13T01:46:10+00:00",
  "events": [
+  {
+   "key": "nba:401910090:heave:401910090504",
+   "league": "nba",
+   "category": "oddity",
+   "tier": "rare",
+   "title": "Cedric Coward: 42-foot buzzer-beater",
+   "detail": "Cedric Coward (Memphis Grizzlies) — Cedric Coward makes 42-foot three point shot (Zach Edey assists) (end of 3Q).",
+   "date": "2026-12-12T22:00Z",
+   "game_id": "401910090",
+   "matchup": "MIL 103, MEM 136",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910090",
+   "teams": [
+    "MEM",
+    "MIL"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+   ],
+   "players": [
+    "Cedric Coward"
+   ],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.6,
+   "found": "2026-12-13T01:46:07+00:00"
+  },
   {
    "key": "cfb:401869532:throw-and-catch-td:4775136",
    "league": "cfb",
