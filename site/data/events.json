@@ -1,6 +1,98 @@
 {
- "updated": "2026-12-13T15:21:01+00:00",
+ "updated": "2026-12-14T05:48:41+00:00",
  "events": [
+  {
+   "key": "nba:401910102:comeback",
+   "league": "nba",
+   "category": "wild",
+   "tier": "rare",
+   "title": "Spurs storm back from 24 points down",
+   "detail": "San Antonio Spurs trailed by 24 and won LAC 106, SA 111.",
+   "date": "2026-12-14T00:00Z",
+   "game_id": "401910102",
+   "matchup": "LAC 106, SA 111",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910102",
+   "teams": [
+    "SA",
+    "LAC"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+   ],
+   "players": [],
+   "facts": [
+    "The biggest comeback in NBA history is 36 points (Jazz over the Nuggets, 1996)."
+   ],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.0,
+   "found": "2026-12-14T05:48:39+00:00"
+  },
+  {
+   "key": "nfl:401873118:scorigami",
+   "league": "nfl",
+   "category": "never-before",
+   "tier": "legendary",
+   "title": "Scorigami! 41–18 has never happened before",
+   "detail": "LAC 41, LV 18 is a final score that had never occurred in NFL history.",
+   "date": "2026-12-13T21:05Z",
+   "game_id": "401873118",
+   "matchup": "LAC 41, LV 18",
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873118",
+   "teams": [
+    "LAC",
+    "LV"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
+   ],
+   "players": [],
+   "facts": [
+    "No NFL game had ever ended 41–18 in 18,437 games since 1920.",
+    "This is the 1103rd unique final score in NFL history."
+   ],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 5.0,
+   "found": "2026-12-14T05:48:38+00:00"
+  },
+  {
+   "key": "nfl:401873116:defensive-2pt:4018731163863",
+   "league": "nfl",
+   "category": "oddity",
+   "tier": "epic",
+   "title": "Defensive two-point return",
+   "detail": "A failed try was returned the length of the field for 2 points. Play: Ted Hurst III 5 Yd pass from Baker Mayfield PAT Attempt Blocked. Recovered by C. Awuzie. Lateral to E.Burke for Defensive Two Point conversion.",
+   "date": "2026-12-13T18:00Z",
+   "game_id": "401873116",
+   "matchup": "TB 33, BAL 32",
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873116",
+   "teams": [
+    "TB",
+    "BAL"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+   ],
+   "players": [],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 3.6,
+   "found": "2026-12-14T05:48:38+00:00"
+  },
   {
    "key": "nba:401910095:heave:401910095330",
    "league": "nba",
