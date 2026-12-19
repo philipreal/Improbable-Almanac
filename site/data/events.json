@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-18T07:37:19+00:00",
+ "updated": "2026-12-19T06:59:24+00:00",
  "events": [
+  {
+   "key": "cfb:401874295:long-play:401874295199",
+   "league": "cfb",
+   "category": "oddity",
+   "tier": "rare",
+   "title": "100-yard interception return touchdown",
+   "detail": "Faletau Satuala went the distance: Faletau Satuala 100 Yd Interception Return (Matthias Dunn Kick)",
+   "date": "2026-12-19T01:00Z",
+   "game_id": "401874295",
+   "matchup": "IU 21, BYU 31",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401874295",
+   "teams": [
+    "BYU",
+    "IU"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png"
+   ],
+   "players": [
+    "Faletau Satuala"
+   ],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.6,
+   "found": "2026-12-19T06:59:23+00:00"
+  },
+  {
+   "key": "nba:401910144:upset",
+   "league": "nba",
+   "category": "wild",
+   "tier": "rare",
+   "title": "12.5-point underdog Bulls win outright",
+   "detail": "Chicago Bulls were 12.5-point underdogs and won CHI 111, SA 107.",
+   "date": "2026-12-19T01:00Z",
+   "game_id": "401910144",
+   "matchup": "CHI 111, SA 107",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910144",
+   "teams": [
+    "CHI",
+    "SA"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+   ],
+   "players": [],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.0,
+   "found": "2026-12-19T06:59:22+00:00"
+  },
   {
    "key": "nfl:401873124:kick-six:4018731244436",
    "league": "nfl",
