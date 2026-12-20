@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-19T06:59:24+00:00",
+ "updated": "2026-12-20T21:57:10+00:00",
  "events": [
+  {
+   "key": "nfl:401873128:tie",
+   "league": "nfl",
+   "category": "oddity",
+   "tier": "rare",
+   "title": "A tie! 13–13",
+   "detail": "BAL 13, PIT 13 ended in a tie after overtime.",
+   "date": "2026-12-20T18:00Z",
+   "game_id": "401873128",
+   "matchup": "BAL 13, PIT 13",
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873128",
+   "teams": [
+    "BAL",
+    "PIT"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+   ],
+   "players": [],
+   "facts": [
+    "Since overtime arrived in 1974, NFL ties usually happen zero to two times per season."
+   ],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.6,
+   "found": "2026-12-20T21:57:08+00:00"
+  },
   {
    "key": "cfb:401874295:long-play:401874295199",
    "league": "cfb",
