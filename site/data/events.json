@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-22T10:56:56+00:00",
+ "updated": "2026-12-27T23:25:37+00:00",
  "events": [
+  {
+   "key": "nba:401910195:upset",
+   "league": "nba",
+   "category": "wild",
+   "tier": "legendary",
+   "title": "17.5-point underdog Thunder win outright",
+   "detail": "Oklahoma City Thunder were 17.5-point underdogs and won OKC 119, HOU 102.",
+   "date": "2026-12-27T20:30Z",
+   "game_id": "401910195",
+   "matchup": "OKC 119, HOU 102",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910195",
+   "teams": [
+    "OKC",
+    "HOU"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+   ],
+   "players": [],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 4.0,
+   "found": "2026-12-27T23:25:35+00:00"
+  },
+  {
+   "key": "nfl:401873146:long-fg:4018731461946",
+   "league": "nfl",
+   "category": "milestone",
+   "tier": "epic",
+   "title": "64-yard field goal",
+   "detail": "Jake Moody drilled a 64-yarder for Atlanta Falcons.",
+   "date": "2026-12-27T18:00Z",
+   "game_id": "401873146",
+   "matchup": "TB 26, ATL 9",
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873146",
+   "teams": [
+    "ATL",
+    "TB"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+   ],
+   "players": [
+    "Jake Moody"
+   ],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 3.0,
+   "found": "2026-12-27T23:25:34+00:00"
+  },
+  {
+   "key": "nfl:401873148:long-fg:4018731482197",
+   "league": "nfl",
+   "category": "milestone",
+   "tier": "rare",
+   "title": "62-yard field goal",
+   "detail": "Chad Ryland drilled a 62-yarder for Arizona Cardinals.",
+   "date": "2026-12-27T18:00Z",
+   "game_id": "401873148",
+   "matchup": "ARI 16, NO 41",
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873148",
+   "teams": [
+    "ARI",
+    "NO"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+   ],
+   "players": [
+    "Chad Ryland"
+   ],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.0,
+   "found": "2026-12-27T23:25:34+00:00"
+  },
   {
    "key": "nba:401910167:heave:401910167493",
    "league": "nba",
