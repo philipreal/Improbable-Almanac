@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-28T03:02:17+00:00",
+ "updated": "2026-12-29T04:00:06+00:00",
  "events": [
+  {
+   "key": "cfb:401874423:defensive-2pt:401874423335",
+   "league": "cfb",
+   "category": "oddity",
+   "tier": "epic",
+   "title": "Defensive two-point return",
+   "detail": "A failed try was returned the length of the field for 2 points. Play: Cale Hellums 1 Yd Run (Dawson Jones PAT blocked)",
+   "date": "2026-12-28T19:00Z",
+   "game_id": "401874423",
+   "matchup": "ARMY 34, VT 18",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401874423",
+   "teams": [
+    "ARMY",
+    "VT"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png"
+   ],
+   "players": [],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 3.6,
+   "found": "2026-12-29T04:00:05+00:00"
+  },
   {
    "key": "nba:401910202:heave:401910202157",
    "league": "nba",
