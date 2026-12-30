@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-29T04:00:06+00:00",
+ "updated": "2026-12-30T21:40:58+00:00",
  "events": [
+  {
+   "key": "cfb:401874427:long-play:401874427404",
+   "league": "cfb",
+   "category": "oddity",
+   "tier": "rare",
+   "title": "100-yard kickoff return touchdown",
+   "detail": "Rayshawn Pleasant went the distance: Rayshawn Pleasant 100 Yd Kickoff Return (Alex McPherson Kick)",
+   "date": "2026-12-30T16:30Z",
+   "game_id": "401874427",
+   "matchup": "LOU 17, AUB 61",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401874427",
+   "teams": [
+    "AUB",
+    "LOU"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
+   ],
+   "players": [
+    "Rayshawn Pleasant"
+   ],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.6,
+   "found": "2026-12-30T21:40:57+00:00"
+  },
   {
    "key": "cfb:401874423:defensive-2pt:401874423335",
    "league": "cfb",
