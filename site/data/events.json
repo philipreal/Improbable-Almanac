@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-30T21:40:58+00:00",
+ "updated": "2027-01-02T06:54:10+00:00",
  "events": [
+  {
+   "key": "nba:streak:team-win:BOS:401910065",
+   "league": "nba",
+   "category": "milestone",
+   "tier": "rare",
+   "title": "Boston Celtics's winning streak reaches 14 wins",
+   "detail": "Boston Celtics (BOS): 14 wins since 2026-12-01, most recently in BOS 121, UTAH 107.",
+   "date": "2027-01-02T02:30Z",
+   "game_id": "",
+   "matchup": "BOS 121, UTAH 107",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910240",
+   "teams": [
+    "BOS"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+   ],
+   "players": [],
+   "facts": [
+    "The 1971-72 Lakers' 33 straight wins is the NBA record.",
+    "19 more wins would tie 1971-72 Lakers."
+   ],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.0,
+   "found": "2027-01-02T06:54:08+00:00"
+  },
+  {
+   "key": "nba:401910239:upset",
+   "league": "nba",
+   "category": "wild",
+   "tier": "rare",
+   "title": "13.5-point underdog Mavericks win outright",
+   "detail": "Dallas Mavericks were 13.5-point underdogs and won DAL 114, HOU 104.",
+   "date": "2027-01-02T01:30Z",
+   "game_id": "401910239",
+   "matchup": "DAL 114, HOU 104",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910239",
+   "teams": [
+    "DAL",
+    "HOU"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+   ],
+   "players": [],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.0,
+   "found": "2027-01-02T06:54:08+00:00"
+  },
+  {
+   "key": "nba:401910237:big-stl:5093267",
+   "league": "nba",
+   "category": "milestone",
+   "tier": "rare",
+   "title": "Collin Murray-Boyles: 9 steals",
+   "detail": "Collin Murray-Boyles (Toronto Raptors) had 9 steals in LAC 95, TOR 130.",
+   "date": "2027-01-02T00:30Z",
+   "game_id": "401910237",
+   "matchup": "LAC 95, TOR 130",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910237",
+   "teams": [
+    "TOR",
+    "LAC"
+   ],
+   "team_logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+   ],
+   "players": [
+    "Collin Murray-Boyles"
+   ],
+   "facts": [],
+   "blurb": "",
+   "source": "detector",
+   "source_name": "",
+   "sport": "",
+   "live": false,
+   "score": 2.0,
+   "found": "2027-01-02T06:54:07+00:00"
+  },
   {
    "key": "cfb:401874427:long-play:401874427404",
    "league": "cfb",
